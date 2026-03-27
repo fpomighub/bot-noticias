@@ -1,0 +1,77 @@
+# =============================================================
+# CUENTAS DE TWITTER/X MONITOREADAS
+# =============================================================
+
+cuentas_monitoreo:
+
+  # ── CUENTAS PRIORITARIAS (boost automático de score) ──────────────────────
+  # Sus tweets con contenido económico siempre aparecen en el dashboard
+
+  gobierno_argentina:
+    - "@jmilei"             # Presidente — PRIORITARIA
+    - "@LuisCaputoAR"       # Ministro de Economía — PRIORITARIA
+    - "@Kicker0024"         # Presidente BCRA (Santiago Bausili) — PRIORITARIA
+    - "@Felii_N"            # Funcionario MECON
+    - "@JoseLuisDazaAR"     # Viceministro de Economía
+    - "@pabloquirno"        # Canciller
+    - "@FedericoFuriase"    # Director BCRA
+    - "@MinEconomia_AR"     # Ministerio de Economía
+    - "@BancoCentral_AR"    # Banco Central
+    - "@MinDesreg_Ar"       # Ministerio de Desregulación
+    - "@VauthierMartin"     # Funcionario MECON
+    - "@fedesturze"         # Ministro de Desregulación
+    - "@alejandrito"        # Embajador en EEUU
+
+  # ── PERIODISTAS Y ANALISTAS ECONÓMICOS ────────────────────────────────────
+  # Prioridad: entrevistas, análisis, notas especiales
+
+  periodistas_economia:
+    - "@flordonovanok"      # Florencia Donovan — La Nación Economía
+    - "@SebastianMaril"     # Sebastián Maril — Analista / YPF
+    - "@OPRArgentina"       # Orlando Ferreres & Asoc.
+    - "@MartinGRozada"      # Martín Rozada — Economista
+    - "@franaldaya"         # Francisco Aldaya — Economía/Mercados
+    - "@pablowende"         # Pablo Wende — Infobae Economía
+    - "@robcachanosky"      # Roberto Cachanosky — Analista
+    - "@mtetaz"             # Martín Tetaz — Economista/Diputado
+
+  internacional:
+    - "@SecScottBessent"    # Secretario del Tesoro EEUU — PRIORITARIA
+    - "@realDonaldTrump"    # Presidente EEUU — PRIORITARIA
+    - "@KGeorgieva"         # Directora FMI — PRIORITARIA
+    - "@IMFNews"            # Fondo Monetario Internacional
+    - "@TrumpDailyPosts"    # Presidente EEUU (posts compilados)
+    - "@WorldBank"          # Banco Mundial
+
+# Palabras clave para filtrar tweets
+keywords_alta_relevancia:
+  - "dólar"
+  - "dollar"
+  - "BCRA"
+  - "reservas"
+  - "cepo"
+  - "bonos"
+  - "Merval"
+  - "deuda"
+  - "FMI"
+  - "IMF"
+  - "tasa"
+  - "inflación"
+  - "inflation"
+  - "peso"
+  - "default"
+  - "reestructuración"
+  - "acuerdo"
+  - "Fed"
+  - "interest rate"
+  - "soja"
+  - "soybean"
+  - "crude oil"
+  - "petróleo"
+  - "tariff"
+  - "arancel"
+  - "treasury"
+  - "desinflación"
+  - "YPF"
+  - "desregulación"
+  - "riesgo país"

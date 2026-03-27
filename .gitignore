@@ -1,0 +1,40 @@
+# Entorno virtual
+venv/
+env/
+.venv/
+
+# Base de datos
+data/
+*.db
+*.sqlite3
+
+# Logs
+logs/
+
+# Credenciales
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos locales
+*.PNG
+*.png
+*.jpg
+web.py

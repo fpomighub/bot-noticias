@@ -1,0 +1,34 @@
+# Bot Noticias — Dependencias
+# Instalar con: pip install -r requirements.txt
+
+# --- Scraping y HTTP ---
+requests==2.31.0
+beautifulsoup4==4.12.3
+lxml==5.1.0
+feedparser==6.0.11          # RSS feeds (método primario)
+httpx==0.27.0               # HTTP async alternativo
+
+# --- Scheduler ---
+APScheduler==3.10.4
+
+# --- Base de datos ---
+SQLAlchemy==2.0.29
+alembic==1.13.1             # migraciones DB
+
+# --- Twitter/X ---
+# No requiere credenciales. Usa Nitter RSS (feedparser, ya incluido arriba).
+# Si en el futuro se quiere migrar a API oficial: pip install tweepy==4.14.0
+
+# --- Telegram ---
+python-telegram-bot==21.3
+
+# --- Utilidades ---
+python-dotenv==1.0.1        # leer .env
+PyYAML==6.0.1               # leer accounts_config.yaml
+pytz==2024.1                # manejo de timezones
+
+# --- Logging ---
+loguru==0.7.2               # logging mejorado
+
+# --- Opcional: NLP básico para scoring ---
+# transformers==4.40.0      # descomentar si querés scoring con ML
